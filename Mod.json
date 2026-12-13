@@ -1,0 +1,13 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "version": "v1.0.0",
+  "id": "yourname.frame-assist",
+  "name": "Frame Assist",
+  "developer": "yourname",
+  "description": "Macro bot and click correction for showcases. Does not save progress.",
+  "settings": {
+    "window": { "type": "int", "name": "Correction window (ticks)", "default": 4, "min": 1, "max": 24 },
+    "cover-late": { "type": "bool", "name": "Cover late clicks", "description": "Presses on the correct tick even if you have not clicked yet.", "default": true }
+  }
+}
